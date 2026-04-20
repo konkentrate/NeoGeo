@@ -34,7 +34,7 @@
     "vein_ridged": "minecraft:overworld/noise_router/vein_ridged",
     "vein_toggle": "minecraft:overworld/noise_router/vein_toggle"
   },
-  "ore_veins_enabled": true,
+  "ore_veins_enabled": false,
   "sea_level": 63,
   "spawn_target": [
     {

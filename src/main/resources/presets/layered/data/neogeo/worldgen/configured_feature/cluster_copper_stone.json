@@ -3,13 +3,13 @@
   "config": {
     "cluster_count": {
       "type": "minecraft:uniform",
-      "min_inclusive": 3,
-      "max_inclusive": 8
+      "min_inclusive": 2,
+      "max_inclusive": 4
     },
     "pocket_size": {
       "type": "minecraft:uniform",
       "min_inclusive": 2,
-      "max_inclusive": 6
+      "max_inclusive": 5
     },
     "spread_radius": {
       "type": "minecraft:uniform",
@@ -23,7 +23,7 @@
     },
     "minerals": [
       {
-        "weight": 0.75,
+        "weight": 0.995,
         "targets": [
           {
             "predicate": {
@@ -40,7 +40,7 @@
         ]
       },
       {
-        "weight": 0.25,
+        "weight": 0.005,
         "targets": [
           {
             "predicate": {
