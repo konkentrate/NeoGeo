@@ -1,0 +1,29 @@
+{
+  "itemGroup.neogeo": "Example Mod Tab",
+  "itemGroup.neogeo.content": "NeoGeo",
+  "block.neogeo.example_block": "Example Block",
+  "item.neogeo.example_item": "Example Item",
+
+  "neogeo.configuration.title": "NeoGeo Configs",
+  "neogeo.configuration.section.neogeo.common.toml": "NeoGeo Configs",
+  "neogeo.configuration.section.neogeo.common.toml.title": "NeoGeo Configs",
+  "neogeo.configuration.items": "Item List",
+  "neogeo.configuration.logDirtBlock": "Log Dirt Block",
+  "neogeo.configuration.magicNumberIntroduction": "Magic Number Text",
+  "neogeo.configuration.magicNumber": "Magic Number",
+
+  "block.neogeo.zinc_ore": "Zinc Ore",
+  "block.neogeo.deepslate_zinc_ore": "Deepslate Zinc Ore",
+  "block.neogeo.zinc_block": "Block of Zinc",
+  "block.neogeo.raw_zinc_block": "Block of Raw Zinc",
+
+  "item.neogeo.zinc_ingot": "Zinc Ingot",
+  "item.neogeo.raw_zinc": "Raw Zinc",
+  "item.neogeo.zinc_nugget": "Zinc Nugget",
+
+  "item.neogeo.zinc_plate": "Zinc Plate",
+  "item.neogeo.zinc_wire": "Zinc Wire",
+  "item.neogeo.zinc_dust": "Zinc Dust",
+  "item.neogeo.crushed_raw_zinc": "Crushed Raw Zinc",
+  "item.neogeo.zinc_rod": "Zinc Rod"
+}

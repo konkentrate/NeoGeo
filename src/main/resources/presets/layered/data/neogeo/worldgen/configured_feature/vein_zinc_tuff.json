@@ -1,0 +1,39 @@
+{
+  "type": "neogeo:ore_vein",
+  "config": {
+    "length": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 20,
+      "max_inclusive": 40
+    },
+    "thickness": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.5,
+      "max_exclusive": 1.5
+    },
+    "curvature": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.15,
+      "max_exclusive": 0.36
+    },
+    "irregularity": {
+      "type": "minecraft:constant",
+      "value": 0.3
+    },
+    "targets": [
+      {
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": ["minecraft:tuff"]
+        },
+        "state_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "neogeo:zinc_ore"
+          }
+        }
+      }
+    ]
+  }
+}
+

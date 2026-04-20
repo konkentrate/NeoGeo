@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "neogeo:block/steel_block"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "neogeo:ore_vein",
+  "config": {
+    "length": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 25,
+      "max_inclusive": 45
+    },
+    "thickness": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.6,
+      "max_exclusive": 1.4
+    },
+    "curvature": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.1,
+      "max_exclusive": 0.3
+    },
+    "irregularity": {
+      "type": "minecraft:constant",
+      "value": 0.2
+    },
+    "targets": [
+      {
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": ["minecraft:deepslate"]
+        },
+        "state_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "neogeo:deepslate_tin_ore"
+          }
+        }
+      }
+    ]
+  }
+}
+

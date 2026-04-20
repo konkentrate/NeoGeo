@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "neogeo:zinc_nugget"
+    },
+    {
+      "item": "neogeo:zinc_nugget"
+    },
+    {
+      "item": "neogeo:zinc_nugget"
+    },
+    {
+      "item": "neogeo:zinc_nugget"
+    },
+    {
+      "item": "neogeo:zinc_nugget"
+    },
+    {
+      "item": "neogeo:zinc_nugget"
+    },
+    {
+      "item": "neogeo:zinc_nugget"
+    },
+    {
+      "item": "neogeo:zinc_nugget"
+    },
+    {
+      "item": "neogeo:zinc_nugget"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "neogeo:zinc_ingot"
+  }
+}

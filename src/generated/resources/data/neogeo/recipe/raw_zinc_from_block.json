@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "neogeo:raw_zinc_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "neogeo:raw_zinc"
+  }
+}
