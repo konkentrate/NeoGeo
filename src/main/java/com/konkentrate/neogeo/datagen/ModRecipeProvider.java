@@ -69,5 +69,52 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .requires(ModItems.ZINC_NUGGET.get(), 9)
                 .unlockedBy("has_zinc_nugget", has(ModItems.ZINC_NUGGET.get()))
                 .save(out, ResourceLocation.fromNamespaceAndPath(NeoGeo.MODID, "zinc_ingot_from_nuggets"));
+
+        // ── Tungsten Recipes ────────────────────────────────────────────────────
+        // Tungsten Ingot from Raw Tungsten (Smelting)
+        oreSmelting(out, List.of(ModItems.RAW_TUNGSTEN.get()), RecipeCategory.MISC, ModItems.TUNGSTEN_INGOT.get(), 0.7f, 200, "tungsten");
+        oreBlasting(out, List.of(ModItems.RAW_TUNGSTEN.get()), RecipeCategory.MISC, ModItems.TUNGSTEN_INGOT.get(), 0.7f, 100, "tungsten");
+
+        // Tungsten Block from 9 Tungsten Ingots
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUNGSTEN_BLOCK.get())
+                .pattern("III")
+                .pattern("III")
+                .pattern("III")
+                .define('I', ModItems.TUNGSTEN_INGOT.get())
+                .unlockedBy("has_tungsten_ingot", has(ModItems.TUNGSTEN_INGOT.get()))
+                .save(out);
+
+        // Tungsten Ingot from Tungsten Block (Shapeless)
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.TUNGSTEN_INGOT.get(), 9)
+                .requires(ModBlocks.TUNGSTEN_BLOCK.get())
+                .unlockedBy("has_tungsten_block", has(ModBlocks.TUNGSTEN_BLOCK.get()))
+                .save(out, ResourceLocation.fromNamespaceAndPath(NeoGeo.MODID, "tungsten_ingot_from_block"));
+
+        // Raw Tungsten Block from 9 Raw Tungsten
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RAW_TUNGSTEN_BLOCK.get())
+                .pattern("RRR")
+                .pattern("RRR")
+                .pattern("RRR")
+                .define('R', ModItems.RAW_TUNGSTEN.get())
+                .unlockedBy("has_raw_tungsten", has(ModItems.RAW_TUNGSTEN.get()))
+                .save(out);
+
+        // Raw Tungsten from Raw Tungsten Block (Shapeless)
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.RAW_TUNGSTEN.get(), 9)
+                .requires(ModBlocks.RAW_TUNGSTEN_BLOCK.get())
+                .unlockedBy("has_raw_tungsten_block", has(ModBlocks.RAW_TUNGSTEN_BLOCK.get()))
+                .save(out, ResourceLocation.fromNamespaceAndPath(NeoGeo.MODID, "raw_tungsten_from_block"));
+
+        // Tungsten Nugget from Tungsten Ingot (Shapeless)
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.TUNGSTEN_NUGGET.get(), 9)
+                .requires(ModItems.TUNGSTEN_INGOT.get())
+                .unlockedBy("has_tungsten_ingot", has(ModItems.TUNGSTEN_INGOT.get()))
+                .save(out);
+
+        // Tungsten Ingot from 9 Tungsten Nuggets (Shapeless)
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.TUNGSTEN_INGOT.get())
+                .requires(ModItems.TUNGSTEN_NUGGET.get(), 9)
+                .unlockedBy("has_tungsten_nugget", has(ModItems.TUNGSTEN_NUGGET.get()))
+                .save(out, ResourceLocation.fromNamespaceAndPath(NeoGeo.MODID, "tungsten_ingot_from_nuggets"));
     }
 }

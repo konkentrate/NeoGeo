@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "priority": 900,
+  "biomes": "#c:is_cold/overworld",
+  "features": [
+    "neogeo:tin_vein_moderate"
+  ],
+  "step": "underground_ores"
+}

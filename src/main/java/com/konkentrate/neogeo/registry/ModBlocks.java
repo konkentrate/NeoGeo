@@ -66,6 +66,20 @@ public class ModBlocks {
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(7f).requiresCorrectToolForDrops().sound(SoundType.METAL)));
 
+    // ── Tungsten ─────────────────────────────────────────────────────────
+    public static final DeferredBlock<Block> TUNGSTEN_ORE = registerBlock("tungsten_ore",
+            () -> new DropExperienceBlock(UniformInt.of(3, 6),
+                    BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops().sound(SoundType.STONE)));
+    public static final DeferredBlock<Block> DEEPSLATE_TUNGSTEN_ORE = registerBlock("deepslate_tungsten_ore",
+            () -> new DropExperienceBlock(UniformInt.of(4, 7),
+                    BlockBehaviour.Properties.of().strength(4f).requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE)));
+    public static final DeferredBlock<Block> TUNGSTEN_BLOCK = registerBlock("tungsten_block",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(6f).requiresCorrectToolForDrops().sound(SoundType.METAL)));
+    public static final DeferredBlock<Block> RAW_TUNGSTEN_BLOCK = registerBlock("raw_tungsten_block",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(6f).requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
     // ── Titanium ─────────────────────────────────────────────────────────
     public static final DeferredBlock<Block> TITANIUM_ORE = registerBlock("titanium_ore",
             () -> new DropExperienceBlock(UniformInt.of(3, 6),

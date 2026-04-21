@@ -42,6 +42,14 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.TIN_BLOCK.get());
         dropSelf(ModBlocks.RAW_TIN_BLOCK.get());
 
+        // ── Tungsten ─────────────────────────────────────────────────────────
+        add(ModBlocks.TUNGSTEN_ORE.get(),
+                block -> createOreDrop(ModBlocks.TUNGSTEN_ORE.get(), ModItems.RAW_TUNGSTEN.get()));
+        add(ModBlocks.DEEPSLATE_TUNGSTEN_ORE.get(),
+                block -> createOreDrop(ModBlocks.DEEPSLATE_TUNGSTEN_ORE.get(), ModItems.RAW_TUNGSTEN.get()));
+        dropSelf(ModBlocks.TUNGSTEN_BLOCK.get());
+        dropSelf(ModBlocks.RAW_TUNGSTEN_BLOCK.get());
+
         // ── Bronze ───────────────────────────────────────────────────────────
         dropSelf(ModBlocks.BRONZE_BLOCK.get());
 

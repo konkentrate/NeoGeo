@@ -3,8 +3,8 @@
   "config": {
     "length": {
       "type": "minecraft:uniform",
-      "min_inclusive": 12,
-      "max_inclusive": 25
+      "min_inclusive": 6,
+      "max_inclusive": 12
     },
     "thickness": {
       "type": "minecraft:uniform",
@@ -21,18 +21,6 @@
       "value": 0.35
     },
     "targets": [
-      {
-        "predicate": {
-          "type": "minecraft:matching_blocks",
-          "blocks": ["minecraft:stone"]
-        },
-        "state_provider": {
-          "type": "minecraft:simple_state_provider",
-          "state": {
-            "Name": "neogeo:titanium_ore"
-          }
-        }
-      },
       {
         "predicate": {
           "type": "minecraft:matching_blocks",

@@ -17,13 +17,90 @@
   "block.neogeo.zinc_block": "Block of Zinc",
   "block.neogeo.raw_zinc_block": "Block of Raw Zinc",
 
+  "block.neogeo.tin_ore": "Tin Ore",
+  "block.neogeo.deepslate_tin_ore": "Deepslate Tin Ore",
+  "block.neogeo.tin_block": "Block of Tin",
+  "block.neogeo.raw_tin_block": "Block of Raw Tin",
+
+  "block.neogeo.bronze_block": "Block of Bronze",
+
+  "block.neogeo.brass_block": "Block of Brass",
+
+  "block.neogeo.steel_block": "Block of Steel",
+
+  "block.neogeo.tungsten_steel_block": "Block of Tungsten Steel",
+
+  "block.neogeo.titanium_ore": "Titanium Ore",
+  "block.neogeo.deepslate_titanium_ore": "Deepslate Titanium Ore",
+  "block.neogeo.titanium_block": "Block of Titanium",
+  "block.neogeo.raw_titanium_block": "Block of Raw Titanium",
+
   "item.neogeo.zinc_ingot": "Zinc Ingot",
   "item.neogeo.raw_zinc": "Raw Zinc",
   "item.neogeo.zinc_nugget": "Zinc Nugget",
-
   "item.neogeo.zinc_plate": "Zinc Plate",
   "item.neogeo.zinc_wire": "Zinc Wire",
   "item.neogeo.zinc_dust": "Zinc Dust",
   "item.neogeo.crushed_raw_zinc": "Crushed Raw Zinc",
-  "item.neogeo.zinc_rod": "Zinc Rod"
+  "item.neogeo.zinc_rod": "Zinc Rod",
+
+  "item.neogeo.tin_ingot": "Tin Ingot",
+  "item.neogeo.raw_tin": "Raw Tin",
+  "item.neogeo.tin_nugget": "Tin Nugget",
+  "item.neogeo.tin_plate": "Tin Plate",
+  "item.neogeo.tin_wire": "Tin Wire",
+  "item.neogeo.tin_dust": "Tin Dust",
+  "item.neogeo.crushed_raw_tin": "Crushed Raw Tin",
+  "item.neogeo.tin_rod": "Tin Rod",
+
+  "block.neogeo.tungsten_ore": "Tungsten Ore",
+  "block.neogeo.deepslate_tungsten_ore": "Deepslate Tungsten Ore",
+  "block.neogeo.tungsten_block": "Block of Tungsten",
+  "block.neogeo.raw_tungsten_block": "Block of Raw Tungsten",
+
+  "item.neogeo.tungsten_ingot": "Tungsten Ingot",
+  "item.neogeo.raw_tungsten": "Raw Tungsten",
+  "item.neogeo.tungsten_nugget": "Tungsten Nugget",
+  "item.neogeo.tungsten_plate": "Tungsten Plate",
+  "item.neogeo.tungsten_wire": "Tungsten Wire",
+  "item.neogeo.tungsten_dust": "Tungsten Dust",
+  "item.neogeo.crushed_raw_tungsten": "Crushed Raw Tungsten",
+  "item.neogeo.tungsten_rod": "Tungsten Rod",
+
+  "item.neogeo.bronze_ingot": "Bronze Ingot",
+  "item.neogeo.bronze_nugget": "Bronze Nugget",
+  "item.neogeo.bronze_plate": "Bronze Plate",
+  "item.neogeo.bronze_wire": "Bronze Wire",
+  "item.neogeo.bronze_dust": "Bronze Dust",
+  "item.neogeo.bronze_rod": "Bronze Rod",
+
+  "item.neogeo.brass_ingot": "Brass Ingot",
+  "item.neogeo.brass_nugget": "Brass Nugget",
+  "item.neogeo.brass_plate": "Brass Plate",
+  "item.neogeo.brass_wire": "Brass Wire",
+  "item.neogeo.brass_dust": "Brass Dust",
+  "item.neogeo.brass_rod": "Brass Rod",
+
+  "item.neogeo.steel_ingot": "Steel Ingot",
+  "item.neogeo.steel_nugget": "Steel Nugget",
+  "item.neogeo.steel_plate": "Steel Plate",
+  "item.neogeo.steel_wire": "Steel Wire",
+  "item.neogeo.steel_dust": "Steel Dust",
+  "item.neogeo.steel_rod": "Steel Rod",
+
+  "item.neogeo.tungsten_steel_ingot": "Tungsten Steel Ingot",
+  "item.neogeo.tungsten_steel_nugget": "Tungsten Steel Nugget",
+  "item.neogeo.tungsten_steel_plate": "Tungsten Steel Plate",
+  "item.neogeo.tungsten_steel_wire": "Tungsten Steel Wire",
+  "item.neogeo.tungsten_steel_dust": "Tungsten Steel Dust",
+  "item.neogeo.tungsten_steel_rod": "Tungsten Steel Rod",
+
+  "item.neogeo.titanium_ingot": "Titanium Ingot",
+  "item.neogeo.raw_titanium": "Raw Titanium",
+  "item.neogeo.titanium_nugget": "Titanium Nugget",
+  "item.neogeo.titanium_plate": "Titanium Plate",
+  "item.neogeo.titanium_wire": "Titanium Wire",
+  "item.neogeo.titanium_dust": "Titanium Dust",
+  "item.neogeo.crushed_raw_titanium": "Crushed Raw Titanium",
+  "item.neogeo.titanium_rod": "Titanium Rod"
 }

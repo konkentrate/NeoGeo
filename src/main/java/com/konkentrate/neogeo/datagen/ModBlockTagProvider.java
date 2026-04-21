@@ -29,6 +29,11 @@ public class ModBlockTagProvider extends BlockTagsProvider {
         tag(ModTags.Blocks.ORES_IN_GROUND_STONE).add(ModBlocks.TIN_ORE.get());
         tag(ModTags.Blocks.ORES_IN_GROUND_DEEPSLATE).add(ModBlocks.DEEPSLATE_TIN_ORE.get());
 
+        // ── Tungsten ─────────────────────────────────────────────────────────
+        tag(ModTags.Blocks.ORES_TUNGSTEN).add(ModBlocks.TUNGSTEN_ORE.get(), ModBlocks.DEEPSLATE_TUNGSTEN_ORE.get());
+        tag(ModTags.Blocks.ORES_IN_GROUND_STONE).add(ModBlocks.TUNGSTEN_ORE.get());
+        tag(ModTags.Blocks.ORES_IN_GROUND_DEEPSLATE).add(ModBlocks.DEEPSLATE_TUNGSTEN_ORE.get());
+
         // ── Titanium ─────────────────────────────────────────────────────────
         tag(ModTags.Blocks.ORES_TITANIUM).add(ModBlocks.TITANIUM_ORE.get(), ModBlocks.DEEPSLATE_TITANIUM_ORE.get());
         tag(ModTags.Blocks.ORES_IN_GROUND_STONE).add(ModBlocks.TITANIUM_ORE.get());
@@ -40,6 +45,8 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                      ModBlocks.ZINC_BLOCK.get(), ModBlocks.RAW_ZINC_BLOCK.get(),
                      ModBlocks.TIN_ORE.get(), ModBlocks.DEEPSLATE_TIN_ORE.get(),
                      ModBlocks.TIN_BLOCK.get(), ModBlocks.RAW_TIN_BLOCK.get(),
+                     ModBlocks.TUNGSTEN_ORE.get(), ModBlocks.DEEPSLATE_TUNGSTEN_ORE.get(),
+                     ModBlocks.TUNGSTEN_BLOCK.get(), ModBlocks.RAW_TUNGSTEN_BLOCK.get(),
                      ModBlocks.BRONZE_BLOCK.get(), ModBlocks.BRASS_BLOCK.get(),
                      ModBlocks.STEEL_BLOCK.get(), ModBlocks.TUNGSTEN_STEEL_BLOCK.get(),
                      ModBlocks.TITANIUM_ORE.get(), ModBlocks.DEEPSLATE_TITANIUM_ORE.get(),
@@ -51,6 +58,8 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                      ModBlocks.ZINC_BLOCK.get(), ModBlocks.RAW_ZINC_BLOCK.get(),
                      ModBlocks.TIN_ORE.get(), ModBlocks.DEEPSLATE_TIN_ORE.get(),
                      ModBlocks.TIN_BLOCK.get(), ModBlocks.RAW_TIN_BLOCK.get(),
+                     ModBlocks.TUNGSTEN_ORE.get(), ModBlocks.DEEPSLATE_TUNGSTEN_ORE.get(),
+                     ModBlocks.TUNGSTEN_BLOCK.get(), ModBlocks.RAW_TUNGSTEN_BLOCK.get(),
                      ModBlocks.BRONZE_BLOCK.get(), ModBlocks.BRASS_BLOCK.get(),
                      ModBlocks.STEEL_BLOCK.get(), ModBlocks.TUNGSTEN_STEEL_BLOCK.get(),
                      ModBlocks.TITANIUM_ORE.get(), ModBlocks.DEEPSLATE_TITANIUM_ORE.get(),

@@ -61,6 +61,16 @@ public class ModItems {
     public static final DeferredItem<Item> TUNGSTEN_STEEL_DUST = ITEMS.registerSimpleItem("tungsten_steel_dust");
     public static final DeferredItem<Item> TUNGSTEN_STEEL_ROD = ITEMS.registerSimpleItem("tungsten_steel_rod");
 
+    // ── Tungsten ─────────────────────────────────────────────────────────
+    public static final DeferredItem<Item> TUNGSTEN_INGOT = ITEMS.registerSimpleItem("tungsten_ingot");
+    public static final DeferredItem<Item> RAW_TUNGSTEN = ITEMS.registerSimpleItem("raw_tungsten");
+    public static final DeferredItem<Item> TUNGSTEN_NUGGET = ITEMS.registerSimpleItem("tungsten_nugget");
+    public static final DeferredItem<Item> TUNGSTEN_PLATE = ITEMS.registerSimpleItem("tungsten_plate");
+    public static final DeferredItem<Item> TUNGSTEN_WIRE = ITEMS.registerSimpleItem("tungsten_wire");
+    public static final DeferredItem<Item> TUNGSTEN_DUST = ITEMS.registerSimpleItem("tungsten_dust");
+    public static final DeferredItem<Item> CRUSHED_RAW_TUNGSTEN = ITEMS.registerSimpleItem("crushed_raw_tungsten");
+    public static final DeferredItem<Item> TUNGSTEN_ROD = ITEMS.registerSimpleItem("tungsten_rod");
+
     // ── Titanium ─────────────────────────────────────────────────────────
     public static final DeferredItem<Item> TITANIUM_INGOT = ITEMS.registerSimpleItem("titanium_ingot");
     public static final DeferredItem<Item> RAW_TITANIUM = ITEMS.registerSimpleItem("raw_titanium");

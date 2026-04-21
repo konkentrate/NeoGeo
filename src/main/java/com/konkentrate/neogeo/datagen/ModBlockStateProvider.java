@@ -26,6 +26,12 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(ModBlocks.TIN_BLOCK);
         blockWithItem(ModBlocks.RAW_TIN_BLOCK);
 
+        // ── Tungsten ─────────────────────────────────────────────────────────
+        blockWithItem(ModBlocks.TUNGSTEN_ORE);
+        blockWithItem(ModBlocks.DEEPSLATE_TUNGSTEN_ORE);
+        blockWithItem(ModBlocks.TUNGSTEN_BLOCK);
+        blockWithItem(ModBlocks.RAW_TUNGSTEN_BLOCK);
+
         // ── Bronze ───────────────────────────────────────────────────────────
         blockWithItem(ModBlocks.BRONZE_BLOCK);
 

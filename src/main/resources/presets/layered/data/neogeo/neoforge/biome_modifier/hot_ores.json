@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "priority": 900,
+  "biomes": "#c:is_hot/overworld",
+  "features": [
+    "neogeo:zinc_vein_moderate",
+    "neogeo:gold_vein_large"
+  ],
+  "step": "underground_ores"
+}

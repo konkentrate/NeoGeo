@@ -33,6 +33,16 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.CRUSHED_RAW_TIN.get());
         basicItem(ModItems.TIN_ROD.get());
 
+        // ── Tungsten ─────────────────────────────────────────────────────────
+        basicItem(ModItems.TUNGSTEN_INGOT.get());
+        basicItem(ModItems.RAW_TUNGSTEN.get());
+        basicItem(ModItems.TUNGSTEN_NUGGET.get());
+        basicItem(ModItems.TUNGSTEN_PLATE.get());
+        basicItem(ModItems.TUNGSTEN_WIRE.get());
+        basicItem(ModItems.TUNGSTEN_DUST.get());
+        basicItem(ModItems.CRUSHED_RAW_TUNGSTEN.get());
+        basicItem(ModItems.TUNGSTEN_ROD.get());
+
         // ── Bronze ───────────────────────────────────────────────────────────
         basicItem(ModItems.BRONZE_INGOT.get());
         basicItem(ModItems.BRONZE_NUGGET.get());

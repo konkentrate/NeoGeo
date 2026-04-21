@@ -47,6 +47,19 @@ public class ModItemTagProvider extends ItemTagsProvider {
         tag(ModTags.Items.CRUSHED_ORES_TIN).add(ModItems.CRUSHED_RAW_TIN.get());
         tag(ModTags.Items.RODS_TIN).add(ModItems.TIN_ROD.get());
 
+        // ── Tungsten Standardized Tags (Forge Common) ────────────────────────
+        tag(ModTags.Items.INGOTS_TUNGSTEN).add(ModItems.TUNGSTEN_INGOT.get());
+        tag(ModTags.Items.NUGGETS_TUNGSTEN).add(ModItems.TUNGSTEN_NUGGET.get());
+        tag(ModTags.Items.ORES_TUNGSTEN).add(ModBlocks.TUNGSTEN_ORE.get().asItem(), ModBlocks.DEEPSLATE_TUNGSTEN_ORE.get().asItem());
+        tag(ModTags.Items.RAW_ORES_TUNGSTEN).add(ModItems.RAW_TUNGSTEN.get());
+        tag(ModTags.Items.STORAGE_BLOCKS_TUNGSTEN).add(ModBlocks.TUNGSTEN_BLOCK.get().asItem());
+        tag(ModTags.Items.STORAGE_BLOCKS_RAW_TUNGSTEN).add(ModBlocks.RAW_TUNGSTEN_BLOCK.get().asItem());
+        tag(ModTags.Items.PLATES_TUNGSTEN).add(ModItems.TUNGSTEN_PLATE.get());
+        tag(ModTags.Items.WIRES_TUNGSTEN).add(ModItems.TUNGSTEN_WIRE.get());
+        tag(ModTags.Items.DUSTS_TUNGSTEN).add(ModItems.TUNGSTEN_DUST.get());
+        tag(ModTags.Items.CRUSHED_ORES_TUNGSTEN).add(ModItems.CRUSHED_RAW_TUNGSTEN.get());
+        tag(ModTags.Items.RODS_TUNGSTEN).add(ModItems.TUNGSTEN_ROD.get());
+
         // ── Bronze Standardized Tags (Forge Common) ──────────────────────────
         tag(ModTags.Items.INGOTS_BRONZE_MODERN).add(ModItems.BRONZE_INGOT.get());
         tag(ModTags.Items.NUGGETS_BRONZE).add(ModItems.BRONZE_NUGGET.get());

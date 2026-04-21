@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "priority": 1000,
+  "biomes": "#c:is_mountain",
+  "features": [
+    "neogeo:iron_vein_stone_mountain",
+    "neogeo:coal_cluster_mountain",
+    "neogeo:emerald_cluster_moderate"
+  ],
+  "step": "underground_ores"
+}

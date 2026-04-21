@@ -13,6 +13,7 @@ public class ModTags {
         /// Block tags registry
         public static final TagKey<Block> ORES_ZINC = createTag("ores/zinc");
         public static final TagKey<Block> ORES_TIN = createTag("ores/tin");
+        public static final TagKey<Block> ORES_TUNGSTEN = createTag("ores/tungsten");
         public static final TagKey<Block> ORES_TITANIUM = createTag("ores/titanium");
 
         // Forge Common generic ore tags for compatibility
@@ -79,6 +80,30 @@ public class ModTags {
                 ResourceLocation.fromNamespaceAndPath("c", "crushed_ores/tin"));
         public static final TagKey<Item> RODS_TIN = ItemTags.create(
                 ResourceLocation.fromNamespaceAndPath("c", "rods/tin"));
+
+        // Tungsten standardized tags
+        public static final TagKey<Item> INGOTS_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "ingots/tungsten"));
+        public static final TagKey<Item> NUGGETS_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "nuggets/tungsten"));
+        public static final TagKey<Item> ORES_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "ores/tungsten"));
+        public static final TagKey<Item> RAW_ORES_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "raw_ores/tungsten"));
+        public static final TagKey<Item> STORAGE_BLOCKS_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "storage_blocks/tungsten"));
+        public static final TagKey<Item> STORAGE_BLOCKS_RAW_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "storage_blocks/raw_tungsten"));
+        public static final TagKey<Item> PLATES_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "plates/tungsten"));
+        public static final TagKey<Item> WIRES_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "wires/tungsten"));
+        public static final TagKey<Item> DUSTS_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "dusts/tungsten"));
+        public static final TagKey<Item> CRUSHED_ORES_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "crushed_ores/tungsten"));
+        public static final TagKey<Item> RODS_TUNGSTEN = ItemTags.create(
+                ResourceLocation.fromNamespaceAndPath("c", "rods/tungsten"));
 
         // Bronze standardized tags
         public static final TagKey<Item> INGOTS_BRONZE_MODERN = ItemTags.create(
