@@ -1,9 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "priority": 1000,
-  "biomes": "#c:is_badlands",
-  "features": [
-    "neogeo:coal_vein"
-  ],
-  "step": "underground_ores"
-}

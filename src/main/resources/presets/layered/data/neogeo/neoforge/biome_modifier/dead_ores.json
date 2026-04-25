@@ -1,9 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "priority": 900,
-  "biomes": "#c:is_dead",
-  "features": [
-    "neogeo:coal_vein_dead"
-  ],
-  "step": "underground_ores"
-}

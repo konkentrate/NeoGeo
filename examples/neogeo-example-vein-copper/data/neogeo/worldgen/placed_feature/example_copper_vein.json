@@ -1,0 +1,28 @@
+{
+  "feature": "neogeo:example_copper_vein",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 25
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_y": {
+          "above_bottom": 40
+        },
+        "max_y": {
+          "above_bottom": 120
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}
+

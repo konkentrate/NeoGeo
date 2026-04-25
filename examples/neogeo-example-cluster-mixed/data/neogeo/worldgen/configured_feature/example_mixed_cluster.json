@@ -1,0 +1,91 @@
+{
+  "type": "neogeo:ore_cluster",
+  "config": {
+    "cluster_count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 3
+    },
+    "pocket_size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 6,
+      "max_inclusive": 12
+    },
+    "spread_radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 15.0,
+      "max_inclusive": 30.0
+    },
+    "density": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.4,
+      "max_inclusive": 0.7
+    },
+    "minerals": [
+      {
+        "weight": 0.6,
+        "targets": [
+          {
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": ["minecraft:stone"]
+            },
+            "state_provider": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "examplemod:gold_ore"
+              }
+            }
+          },
+          {
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": ["minecraft:deepslate"]
+            },
+            "state_provider": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "examplemod:deepslate_gold_ore"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "weight": 0.3,
+        "targets": [
+          {
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": ["minecraft:stone"]
+            },
+            "state_provider": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "examplemod:copper_ore"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "weight": 0.1,
+        "targets": [
+          {
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": ["minecraft:deepslate"]
+            },
+            "state_provider": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "examplemod:deepslate_platinum_ore"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+

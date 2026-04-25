@@ -1,0 +1,28 @@
+{
+  "feature": "neogeo:example_mixed_cluster",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 8
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_y": {
+          "above_bottom": 10
+        },
+        "max_y": {
+          "above_bottom": 64
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}
+

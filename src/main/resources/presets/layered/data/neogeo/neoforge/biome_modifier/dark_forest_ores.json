@@ -1,9 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "priority": 900,
-  "biomes": "#c:is_dark_forest",
-  "features": [
-    "neogeo:tungsten_vein_rare"
-  ],
-  "step": "underground_ores"
-}

@@ -1,0 +1,57 @@
+{
+  "type": "neogeo:ore_cluster",
+  "config": {
+    "cluster_count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 4
+    },
+    "pocket_size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 8
+    },
+    "spread_radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 10.0,
+      "max_inclusive": 20.0
+    },
+    "density": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0.5,
+      "max_inclusive": 0.75
+    },
+    "minerals": [
+      {
+        "weight": 1.0,
+        "targets": [
+          {
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": ["minecraft:stone", "minecraft:granite", "minecraft:diorite"]
+            },
+            "state_provider": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "examplemod:tin_ore"
+              }
+            }
+          },
+          {
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": ["minecraft:deepslate"]
+            },
+            "state_provider": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "examplemod:deepslate_tin_ore"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+
