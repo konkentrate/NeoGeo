@@ -3,6 +3,7 @@ package com.konkentrate.neogeo.registry;
 import com.konkentrate.neogeo.NeoGeo;
 import com.konkentrate.neogeo.worldgen.feature.OreClusterFeature;
 import com.konkentrate.neogeo.worldgen.feature.OreVeinFeature;
+import com.konkentrate.neogeo.worldgen.feature.OutcropFeature;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -17,6 +18,9 @@ public class ModFeatures {
 
     public static final DeferredHolder<Feature<?>, OreClusterFeature> ORE_CLUSTER =
             FEATURES.register("ore_cluster", () -> new OreClusterFeature());
+
+    public static final DeferredHolder<Feature<?>, OutcropFeature> OUTCROP =
+            FEATURES.register("outcrop", () -> new OutcropFeature());
 }
 
 /**

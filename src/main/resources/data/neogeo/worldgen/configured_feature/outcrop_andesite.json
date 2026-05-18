@@ -1,0 +1,38 @@
+{
+  "type": "neogeo:outcrop",
+  "config": {
+    "radius": {"type": "minecraft:uniform", "min_inclusive": 2, "max_inclusive": 4},
+    "height": {"type": "minecraft:uniform", "min_inclusive": 8, "max_inclusive": 14},
+    "targets": [
+      {
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:stone",
+            "minecraft:granite",
+            "minecraft:diorite",
+            "minecraft:andesite",
+            "minecraft:tuff",
+            "minecraft:dirt",
+            "minecraft:grass_block",
+            "minecraft:gravel",
+            "minecraft:coarse_dirt",
+            "minecraft:sand",
+            "minecraft:sandstone",
+            "minecraft:red_sand",
+            "minecraft:red_sandstone",
+            "minecraft:air"
+          ]
+        },
+        "state_provider": {
+          "type": "minecraft:weighted_state_provider",
+          "entries": [
+            {"weight": 6, "data": {"Name": "minecraft:andesite"}},
+            {"weight": 2, "data": {"Name": "minecraft:stone"}},
+            {"weight": 1, "data": {"Name": "minecraft:polished_andesite"}}
+          ]
+        }
+      }
+    ]
+  }
+}

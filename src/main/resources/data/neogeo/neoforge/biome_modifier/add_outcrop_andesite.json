@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#c:is_overworld",
+  "features": "neogeo:outcrop_andesite",
+  "step": "local_modifications"
+}
